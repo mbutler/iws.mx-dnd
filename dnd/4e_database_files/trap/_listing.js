@@ -180,6 +180,7 @@ od.reader.jsonp_data_listing(20130703, "trap", ["ID", "Name", "Type", "GroupRole
     ["trap407", "Lightningstone Field", "Hazard", "Standard", "21", "TPB"],
     ["trap408", "Lightningstone Field (Elite)", "Hazard", "Elite", "21", "TPB"],
     ["trap1150", "Salt Karst Collapse", "Hazard", "None", "21", "Dun215"],
+    ["trap1152", "Soulfall Ignition", "Hazard", "Standard", "21", "E1"],
     ["trap525", "Venomous Spines", "Hazard", "Elite", "21", "DSCC"],
     ["trap77", "View Beyond", "Hazard", "Standard", "21", "Dun159"],
     ["trap504", "Eldritch Storm", "Hazard", "Standard", "22", "Tomb of Horrors"],
