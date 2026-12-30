@@ -4,7 +4,7 @@ od.reader.jsonp_catalog(20130616, {
     "feat": 3261,
     "item": 1965,
     "background": 817,
-    "trap": 776,
+    "trap": 777,
     "implement": 648,
     "weapon": 631,
     "paragonpath": 577,
